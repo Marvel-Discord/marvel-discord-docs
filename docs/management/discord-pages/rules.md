@@ -94,12 +94,12 @@ We provide numerous spaces to discuss spoilers for recent content. We expect all
 - If you want to share something you have already uploaded to a different site, upload it again here in the channel instead of simply sharing a link to that other site. If you're unable to upload it here due to size restrictions or other reasons, you may share a link to the other site but **only** if accompanied by a relevant preview, snippet or screenshot, and a little text description.
 - Promotion for services that are paid are not allowed in any capacity. You cannot share links to web shops, promote doing commissions, etc.
 
+---
+
 ### 3. AI Creations
 
 - As per rule 3.1, it is only allowed to share creations made by yourself or people you know. As such, sharing creations made by AI is not allowed as it is not made by yourself.
 - However, if you create something where you did a significant part, and you used AI for part of it, it is allowed to share this, **as long as you are clear about using AI**. For example, if you write a comic book by yourself and use AI for the art, you are allowed to share this.
-
----
 
 ### 4. Forum Tags
 
