@@ -8,7 +8,7 @@ slug: ./
 
 | Manager                        | Shadow                           |
 | ------------------------------ | -------------------------------- |
-| @[gryphyn](425133411837935628) | @[bowgaming](299977242870808577) |
+| @[julianinvictus](621018366655725570) | @[bowgaming](299977242870808577) |
 
 [Marvel Modmail](https://discord.com/users/915931490666283058) is a Discord bot that facilitates the sending of direct messages to the server's staff team.
 
