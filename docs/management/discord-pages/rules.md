@@ -90,15 +90,16 @@ We provide numerous spaces to discuss spoilers for recent content. We expect all
 ### 2. Self-Promotion
 
 - Self-promotion in the art channels is allowed in *limited* capacity. You are allowed to share links to social media platforms where you share your art, such as YouTube, Instagram, etc.
-- You are only allowed to share such links if accompanied by a relevant post. For example, you can share a post of a drawing you made along with a link to your social media where you share more art. You **cannot** just simply share a link to your socials without an accompanying post.
+- You are **only** allowed to share such links if accompanied by a relevant post. For example, you can share a post of a drawing you made along with a link to your social media where you share more art. You **cannot** just simply share a link to your socials without an accompanying post. 
+- If you want to share something you have already uploaded to a different site, upload it again here in the channel instead of simply sharing a link to that other site. If you're unable to upload it here due to size restrictions or other reasons, you may share a link to the other site but **only** if accompanied by a relevant preview, snippet or screenshot, and a little text description.
 - Promotion for services that are paid are not allowed in any capacity. You cannot share links to web shops, promote doing commissions, etc.
+
+---
 
 ### 3. AI Creations
 
 - As per rule 3.1, it is only allowed to share creations made by yourself or people you know. As such, sharing creations made by AI is not allowed as it is not made by yourself.
 - However, if you create something where you did a significant part, and you used AI for part of it, it is allowed to share this, **as long as you are clear about using AI**. For example, if you write a comic book by yourself and use AI for the art, you are allowed to share this.
-
----
 
 ### 4. Forum Tags
 
@@ -107,6 +108,7 @@ We provide numerous spaces to discuss spoilers for recent content. We expect all
 ### 5. Server Rules
 
 - All other server rules still apply in the art channels. As such, you are not allowed to share NSFW creations or strongly political creations. 
+- As per rule 1.4, this is an English-only server. This extends to content sharing as well. As such, you are not allowed to share non-English content.
 - If you want to share creations that contain spoilers for upcoming or recent releases, you need to spoiler mark your creations along with stating what movie/show/game/etc. it contains spoilers for.
 
 ---

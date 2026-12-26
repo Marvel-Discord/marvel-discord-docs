@@ -75,3 +75,5 @@ This channel contains a list linking to our archive of all our spoiler channel d
 - **Spider-Man: Brand New Day**: https://discord.com/channels/281648235557421056/1109731838290829322/1531228511933698074
 - **Marvel's Wolverine**: https://discord.com/channels/281648235557421056/1109731773815992361/1547948728390778990
 - **VisionQuest**: https://discord.com/channels/281648235557421056/1109731769269366834/1558809506253766740
+- **Avengers: Doomsday**: https://discord.com/channels/281648235557421056/1109731838290829322/1578357724331380808
+- **Avengers: Doomsday** (no spoilers, only theories): https://discord.com/channels/281648235557421056/1109731769269366834/1579520353775001620
